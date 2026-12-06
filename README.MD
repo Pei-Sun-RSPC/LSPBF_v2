@@ -4,7 +4,7 @@
 
 [![License: CC BY-SA 4.0](https://img.shields.io/badge/License-CC%20BY--SA%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by-sa/4.0/)
 
-LSPBF v2 is an open-source, Monte Carlo based photon buildup factor (BUF) database
+LSPBF v2 is an open-access, Monte Carlo based, photon buildup factor (BUF) database
 developed by the NPTS team at the Institute of Applied Physics and Computational
 Mathematics (IAPCM). It is intended for point-kernel programs used in dose
 assessment and shielding design, and for radiation-shielding parameter calculation
